@@ -1,4 +1,4 @@
-Note: this readme file was generated entirely with AI. Could be some problems with it.
+I did this project over the course of a couple weeks in summer 2024, and haven't looked at it since. I decided to put on my GitHub as a tangible code sample, as all other programming projects that I have worked on are in private repos not owned by me. Note: this readme file was generated entirely with AI. Could be some problems with it.
 
 # Neural Networks from Scratch
 
